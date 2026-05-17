@@ -27,7 +27,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="text-white font-medium mb-1">Our Office</h4>
-                  <p className="text-brand-concrete text-sm">Level 42, The Landmark Building<br />Connaught Place, New Delhi</p>
+                  <p className="text-brand-concrete text-sm">Level 42, The Landmark Building<br />Connaught Place,Dubai</p>
                 </div>
               </div>
               

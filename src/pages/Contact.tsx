@@ -93,8 +93,8 @@ const Contact = () => {
                   <MapPin className="text-brand-gold flex-shrink-0" size={20} />
                   <p className="text-white text-xl font-light leading-relaxed">
                     Level 42, The Landmark Building<br />
-                    Connaught Place, New Delhi<br />
-                    India, 110001
+                    Connaught Place, DUBAI<br />
+                   
                   </p>
                 </div>
                 <div className="flex items-center gap-6">
